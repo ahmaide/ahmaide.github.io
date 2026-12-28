@@ -51,66 +51,49 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 
-function addProject(title, imageSrc, description, tools, githubLink, reportLink, youtubeLink) {
-    const grid = document.getElementById('projects-grid');
-    if (!grid) return; 
+function addProject(project, gridId) {
+    const grid = document.getElementById(gridId || 'projects-grid');
+    if (!grid) return;
 
-    // 1. Create Card
     const card = document.createElement('div');
-    card.className = 'project-card glass-card';
+    card.className = 'project-card glass-card reveal';
 
-    // 2. Image Section
     const imgContainer = document.createElement('div');
     imgContainer.className = 'card-image';
     const img = document.createElement('img');
-    img.src = imageSrc;
-    img.alt = title;
-    // Fallback if image fails to load
-    img.onerror = function() { 
-        this.src = 'https://via.placeholder.com/400x250/0b0e14/38bdf8?text=Project+Image'; 
+    img.src = project.image;
+    img.alt = project.title;
+    img.loading = 'lazy';
+    img.onerror = function() {
+        this.onerror = null;
+        imgContainer.classList.add('no-image');
+        this.remove();
     };
     imgContainer.appendChild(img);
 
-    // 3. Content Section
     const content = document.createElement('div');
     content.className = 'card-content';
 
     const h3 = document.createElement('h3');
-    h3.textContent = title;
+    h3.textContent = project.title;
 
     const p = document.createElement('p');
-    p.textContent = description;
+    p.textContent = project.description;
 
-    // 4. Tools (Split string into tags)
     const toolsContainer = document.createElement('div');
     toolsContainer.className = 'tech-tags';
-    if (tools) {
-        const toolList = tools.split(',');
-        toolList.forEach(tool => {
-            const span = document.createElement('span');
-            span.textContent = tool.trim();
-            toolsContainer.appendChild(span);
-        });
-    }
+    (project.tools || '').split(',').filter(t => t.trim()).forEach(tool => {
+        const span = document.createElement('span');
+        span.textContent = tool.trim();
+        toolsContainer.appendChild(span);
+    });
 
-    // 5. Links Buttons
     const linksContainer = document.createElement('div');
     linksContainer.className = 'card-links';
+    (project.links || []).forEach(link => {
+        linksContainer.appendChild(createLinkBtn(link.url, link.icon, link.label));
+    });
 
-    if (githubLink) {
-        const btn = createLinkBtn(githubLink, 'fab fa-github', 'Code');
-        linksContainer.appendChild(btn);
-    }
-    if (youtubeLink) {
-        const btn = createLinkBtn(youtubeLink, 'fab fa-youtube', 'Demo');
-        linksContainer.appendChild(btn);
-    }
-    if (reportLink) {
-        const btn = createLinkBtn(reportLink, 'fas fa-file-alt', 'Report');
-        linksContainer.appendChild(btn);
-    }
-
-    // Assemble
     content.appendChild(h3);
     content.appendChild(p);
     content.appendChild(toolsContainer);
@@ -119,13 +102,40 @@ function addProject(title, imageSrc, description, tools, githubLink, reportLink,
     card.appendChild(imgContainer);
     card.appendChild(content);
     grid.appendChild(card);
+    observeReveal(card);
 }
 
 function createLinkBtn(url, iconClass, text) {
     const a = document.createElement('a');
     a.href = url;
     a.target = '_blank';
+    a.rel = 'noopener';
     a.className = 'project-btn';
-    a.innerHTML = `<i class="${iconClass}"></i> ${text}`;
+    const icon = document.createElement('i');
+    icon.className = iconClass;
+    a.appendChild(icon);
+    a.appendChild(document.createTextNode(' ' + text));
     return a;
 }
+
+/* --- Scroll reveal: content stays visible if JavaScript or the observer is unavailable --- */
+let revealObserver = null;
+if ('IntersectionObserver' in window) {
+    document.documentElement.classList.add('reveal-enabled');
+    revealObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                revealObserver.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.12 });
+}
+
+function observeReveal(el) {
+    if (revealObserver) revealObserver.observe(el); else el.classList.add('visible');
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.reveal').forEach(observeReveal);
+});

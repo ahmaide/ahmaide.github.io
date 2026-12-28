@@ -3,19 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ahmaide Awawda | Robotics & AI Portfolio</title>
+    <title>Ahmaide Awawda</title>
+    <meta name="description" content="Ahmaide Awawda: M.Sc. in Computer Science with Amazon Robotics operations experience. Backend, embedded, and machine learning projects.">
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
 </head>
 <body class="dark-theme">
-    
+
     <nav class="glass-nav">
-        <div class="logo">AA<span class="dot">.</span></div>
+        <a href="index.html" class="logo">AA<span class="dot">.</span></a>
         <div class="nav-links">
+            <a href="#experience">Experience</a>
             <a href="projects.html">Projects</a>
             <a href="#contact-section">Contact</a>
-            
+
             <label class="switch">
                 <input type="checkbox" id="theme-toggle" onclick="toggleTheme()">
                 <span class="slider round"></span>
@@ -27,22 +29,29 @@
 
     <section class="hero-section">
         <div class="hero-content">
-            <div class="badge">Operational Robotics Area Manager</div>
+            <div class="badge">M.Sc. Computer Science · UNM 2026</div>
             <h1><span class="gradient-text">Ahmaide Awawda</span></h1>
             <p>
-                Masters Candidate in CS @ UNM. Engineering Graduate from Birzeit. 
-                Merging <strong>Amazon Operations</strong> leadership with high-performance <strong>Backend Development</strong> and <strong>AI</strong>.
+                I lead operations at an <strong>Amazon Robotics</strong> fulfillment center and build
+                <strong>backend services</strong>, <strong>hardware-in-the-loop test systems</strong>,
+                and <strong>GPU machine learning pipelines</strong>.
             </p>
-            
+
+            <div class="hero-meta">
+                <span><i class="fas fa-flag-usa"></i> U.S. citizen</span>
+                <span><i class="fas fa-plane-departure"></i> Open to relocation</span>
+            </div>
+
             <div class="social-links-hero">
-                <a href="https://www.linkedin.com/in/ahmaide-awawda/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://www.linkedin.com/in/ahmaide-awawda-57b220208/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
                 <a href="https://github.com/ahmaide" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
                 <a href="https://codeforces.com/profile/ahmaide" target="_blank" title="Codeforces"><i class="fas fa-code"></i></a>
                 <a href="mailto:ahmaidyt@gmail.com" title="Send Email"><i class="fas fa-envelope"></i></a>
             </div>
 
             <div class="hero-buttons">
-                <a href="Resume_Ahmaide.pdf" class="btn primary-btn"><i class="fas fa-download"></i> Resume</a>
+                <a href="Resume_Ahmaide.pdf" class="btn primary-btn" target="_blank"><i class="fas fa-download"></i> Resume</a>
+                <a href="projects.html" class="btn secondary-btn"><i class="fas fa-layer-group"></i> Projects</a>
             </div>
         </div>
 
@@ -54,29 +63,166 @@
         </div>
     </section>
 
-    <section class="info-grid">
-        <div class="card glass-card">
-            <i class="fas fa-brain accent-icon"></i>
-            <h3>AI & ML</h3>
-            <p>TensorFlow, Optimization Tools</p>
+    <section class="stats-strip reveal">
+        <div class="stat">
+            <span class="stat-number">80+</span>
+            <span class="stat-label">associates led at Amazon Robotics</span>
         </div>
-        <div class="card glass-card">
-            <i class="fas fa-server accent-icon"></i>
-            <h3>Backend</h3>
-            <p>Spring Boot, Django, Kafka</p>
+        <div class="stat">
+            <span class="stat-number">31</span>
+            <span class="stat-label">hardware-in-the-loop tests written</span>
         </div>
-        <div class="card glass-card">
-            <i class="fas fa-chart-line accent-icon"></i>
-            <h3>Leadership</h3>
-            <p>Ops Manager @ Amazon</p>
+        <div class="stat">
+            <span class="stat-number">1.1 TB</span>
+            <span class="stat-label">seismic data processed on GPU</span>
+        </div>
+        <div class="stat">
+            <span class="stat-number">6x</span>
+            <span class="stat-label">end-to-end pipeline speedup</span>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title reveal">What I <span class="gradient-text">work on</span></h2>
+        <div class="info-grid">
+            <div class="card glass-card reveal">
+                <i class="fas fa-server accent-icon"></i>
+                <h3>Backend & Cloud</h3>
+                <p>Spring Boot, Django, Node.js, REST APIs, Docker, AWS Lambda, API Gateway, DynamoDB</p>
+            </div>
+            <div class="card glass-card reveal">
+                <i class="fas fa-brain accent-icon"></i>
+                <h3>AI & ML</h3>
+                <p>PyTorch, YOLO, CUDA, Scikit-learn, LLM evaluation, agentic workflows with Claude Code</p>
+            </div>
+            <div class="card glass-card reveal">
+                <i class="fas fa-microchip accent-icon"></i>
+                <h3>Embedded Systems</h3>
+                <p>C/C++ firmware, UART, I2C, SPI, CAN, Raspberry Pi, ESP8266, Pytest hardware testing</p>
+            </div>
+            <div class="card glass-card reveal">
+                <i class="fas fa-users-gear accent-icon"></i>
+                <h3>Operations Leadership</h3>
+                <p>Area Manager II at an Amazon Robotics fulfillment center, data-driven process improvement</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section">
+        <h2 class="section-title reveal">Experience</h2>
+        <div class="timeline">
+
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card glass-card">
+                    <div class="timeline-head">
+                        <div>
+                            <h3>Embedded Engineer Intern</h3>
+                            <span class="company">URSA Science · Santa Fe, NM</span>
+                        </div>
+                        <span class="dates">Mar 2026 – Aug 2026</span>
+                    </div>
+                    <ul>
+                        <li>Developed low-level C/C++ firmware on AD3, Linux, and Raspberry Pi over UART, I2C, SPI, and CAN.</li>
+                        <li>Wrote 31 hardware-in-the-loop Pytest tests covering all 5 MCU interfaces, using Claude Code agentic workflows.</li>
+                        <li>Deployed a Dockerized pnpm/Turborepo manufacturing execution system and connected its TypeScript/React test stations to Pytest over serial.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card glass-card">
+                    <div class="timeline-head">
+                        <div>
+                            <h3>Area Manager II</h3>
+                            <span class="company">Amazon · Albuquerque, NM</span>
+                        </div>
+                        <span class="dates">Jun 2024 – Present</span>
+                    </div>
+                    <ul>
+                        <li>Lead 80+ associates in a robotics fulfillment center, driving a 12% efficiency gain through data-driven processes.</li>
+                        <li>Resolved a throughput bottleneck in vendor returns by redesigning 12 workstation layouts.</li>
+                        <li>Completed a 7-month software engineering mentorship focused on Kubernetes and distributed cloud systems.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card glass-card">
+                    <div class="timeline-head">
+                        <div>
+                            <h3>Freelance AI Specialist</h3>
+                            <span class="company">Outlier · Remote</span>
+                        </div>
+                        <span class="dates">May 2025 – Mar 2026</span>
+                    </div>
+                    <ul>
+                        <li>Graded 500+ LLM and AI agent responses on PyTorch and NLP tasks, flagging reasoning and code errors for RLHF.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card glass-card">
+                    <div class="timeline-head">
+                        <div>
+                            <h3>Backend Engineer Intern</h3>
+                            <span class="company">Exalt Technologies (Client: HP)</span>
+                        </div>
+                        <span class="dates">Jun 2023 – Sep 2023</span>
+                    </div>
+                    <ul>
+                        <li>Built 3 Spring Boot microservices behind a Spring Cloud API Gateway, exposing 13 REST endpoints with JWT auth.</li>
+                        <li>Stored users in MongoDB and tasks in MySQL, covered by 40+ JUnit tests, and prototyped Kafka messaging.</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title reveal">Education</h2>
+        <div class="edu-grid">
+            <div class="glass-card edu-card reveal">
+                <i class="fas fa-graduation-cap accent-icon"></i>
+                <h3>M.Sc. in Computer Science</h3>
+                <span class="company">University of New Mexico</span>
+                <span class="dates">Aug 2024 – May 2026 · GPA 3.55</span>
+                <p>Completed while working full time as an Area Manager at Amazon Robotics.</p>
+            </div>
+            <div class="glass-card edu-card reveal">
+                <i class="fas fa-microchip accent-icon"></i>
+                <h3>B.Sc. in Computer Systems Engineering</h3>
+                <span class="company">Birzeit University</span>
+                <span class="dates">Sep 2019 – Feb 2024</span>
+                <p>2nd place locally in Google Hash Code.</p>
+            </div>
+            <div class="glass-card edu-card reveal">
+                <i class="fab fa-aws accent-icon"></i>
+                <h3>AWS Certified Cloud Practitioner</h3>
+                <span class="company">Amazon Web Services</span>
+                <span class="dates">Certification</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title reveal">Featured <span class="gradient-text">projects</span></h2>
+        <div id="featured-grid" class="grid-layout"></div>
+        <div class="center-row reveal">
+            <a href="projects.html" class="btn secondary-btn">See all projects <i class="fas fa-arrow-right"></i></a>
         </div>
     </section>
 
     <section id="contact-section" class="contact-section">
-        <div class="contact-container">
+        <div class="contact-container reveal">
             <h2>Let's Connect</h2>
-            <p class="contact-sub">Have a project in mind or want to discuss Robotics? Send me a message.</p>
-            
+            <p class="contact-sub">Hiring for software, embedded, or robotics roles? Send me a message.</p>
+
             <form id="contact-form" action="https://formspree.io/f/mzdzpdoo" method="POST" class="contact-form">
                 <div class="input-group">
                     <input type="text" name="name" placeholder="Your Name" required>
@@ -94,9 +240,13 @@
     </div>
 
     <footer>
-        <p class="copyright">© 2025 Ahmaide Awawda • Albuquerque, NM</p>
+        <p class="copyright">© 2026 Ahmaide Awawda · Open to relocation</p>
     </footer>
 
     <script src="scripts.js"></script>
+    <script src="projects-data.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => loadProjects('featured-grid', true));
+    </script>
 </body>
 </html>

@@ -11,9 +11,10 @@
 <body class="dark-theme">
 
     <nav class="glass-nav">
-        <div class="logo">AA<span class="dot">.</span></div>
+        <a href="index.html" class="logo">AA<span class="dot">.</span></a>
         <div class="nav-links">
             <a href="index.html">Home</a>
+            <a href="index.html#experience">Experience</a>
             <a href="projects.html" class="active-link">Projects</a>
             
             <label class="switch">
@@ -26,8 +27,8 @@
     </nav>
 
     <section class="projects-header">
-        <h1>Selected <span class="gradient-text">Works</span></h1>
-        <p>A collection of software, architecture, and AI implementations.</p>
+        <h1>Selected <span class="gradient-text">Projects</span></h1>
+        <p>Backend services, embedded systems, GPU computing, and machine learning.</p>
     </section>
 
     <main class="projects-container">
@@ -36,95 +37,13 @@
     </main>
 
     <footer>
-        <p class="copyright">© 2025 Ahmaide Awawda • Albuquerque, NM</p>
+        <p class="copyright">© 2026 Ahmaide Awawda · Open to relocation</p>
     </footer>
 
     <script src="scripts.js"></script>
-
+    <script src="projects-data.js"></script>
     <script>
-        function loadProjects() {    
-            addProject(
-                "Farm Supervisor", 
-                "projects_images/farmSupervisor.png", 
-                "A mobile application developed for farmers, that enables them to create accounts, log in, add lands and crops with their history. The app sends recommendation based on plant info, behavior, and similar farmers. It also warns of weather conditions and pests.", 
-                "Android Studio, Django, MongoDB, JWT Tokens, Microservices", 
-                "https://github.com/ahmaide/Farm-Supervisor-Graduation-Project", 
-                "https://drive.google.com/file/d/12Nx3t2CPqfSSH6D-fozEY7MURpyAc14Z/view?usp=drive_link", 
-                "https://www.youtube.com/watch?v=BEska5wem78"
-            );
-
-            addProject(
-                "Task Manager Backend", 
-                "projects_images/taskManager.png", 
-                "A backend service that allows authenticated users to create and reserve their own tasks and share results.", 
-                "Spring Boot, MySQL, MongoDB, Kafka, JWT Tokens", 
-                "https://github.com/ahmaide/springboot-backend-internship", 
-                "", 
-                ""
-            );
-
-            addProject(
-                "Multicycle RISC Processor", 
-                "projects_images/architecture.png", 
-                "A Multicycle RISC processor design and implementation, with a specified instruction set, including registers, data memory, ALU, control unit, and branch stack.", 
-                "Verilog HDL", 
-                "https://github.com/ahmaide/Computer-Architecture-Projects/tree/main/Multicycle%20Processor%20Project", 
-                "https://drive.google.com/file/d/1uO81LGORloSXka5xKPFjiS0_6ChRZ4Ji/view?usp=drive_link", 
-                ""
-            );
-
-            addProject(
-                "Image Retrieval System", 
-                "projects_images/color_features.jpg", 
-                "An Image retrieval system, with implementation of Color Histograms and color moments on the waggle dataset to classify images, alongside the system's evaluation.", 
-                "Python, Kaggle Dataset, OpenCV", 
-                "https://github.com/ahmaide/Computer-Vision-Projects/tree/main/Project%202%20(Color%20Feature%20Extraction)", 
-                "https://drive.google.com/file/d/1V8nd6PJgZXLo8JXuyP1nYDG-FCW3BF-D/view?usp=sharing", 
-                ""
-            );
-
-            addProject(
-                "Chocolate Factory Sim", 
-                "projects_images/realTime.png", 
-                "A multithreading simulation with dynamic argument variables for a chocolate factory with different types of workers, where each worker is represented in a thread.", 
-                "C++, OpenGL, Makefile", 
-                "https://github.com/ahmaide/RealTimeProjects-MultiprocessingAndMultithreading-IncludingOpenGL/tree/main/Project%203%20(Pthreads%20Under%20Linux)", 
-                "", 
-                ""
-            );
-
-            addProject(
-                "Maze Solving Robot", 
-                "projects_images/interface.jpg", 
-                "A robot using Arduino Uno, sensors, and encoders. It memorizes a 16x16 maze then solves it by calculating the shortest path.", 
-                "Arduino Uno, IR Sensors, Ultrasonic, C++", 
-                "https://github.com/ahmaide/MicroMouse-MazeSolving-InterfacingTechniquesProject", 
-                "", 
-                "https://trello.com/b/7iX6toFh/encs4380-final-project" 
-            );
-
-            addProject(
-                "Handwritten Recognition", 
-                "projects_images/cnn.png", 
-                "Handwritten Character Recognition system using CNNs (Deep Learning). Uses dataset augmentation, transfer learning, and system evaluation.", 
-                "Python, Jupyter, Tensorflow, OpenCV", 
-                "https://github.com/ahmaide/Computer-Vision-Projects/tree/main/Project%203%20(AHCR%20CNN)", 
-                "https://drive.google.com/drive/u/0/folders/1rBMv_-64U-WAwwei0D7qb2xvmlrbykre", 
-                ""
-            );
-
-            addProject(
-                "Tweet Emotion Classifier", 
-                "projects_images/tweet_emotion.png", 
-                "An application that takes a set of tweets containing emojis to train, then classifies a given tweet as positive or negative.", 
-                "Python, Scikit-Learn, Pandas", 
-                "https://github.com/ahmaide/Artificial-Intelligence---Projects/blob/main/Project%202%20-%20Tweets%20Classification/preprocess.py", 
-                "https://drive.google.com/drive/u/0/folders/1rBMv_-64U-WAwwei0D7qb2xvmlrbykre", 
-                ""
-            );
-        }
-
-        document.addEventListener('DOMContentLoaded', loadProjects);
+        document.addEventListener('DOMContentLoaded', () => loadProjects('projects-grid', false));
     </script>
 </body>
 </html>
