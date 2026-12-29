@@ -7,6 +7,7 @@ const PROJECTS = [
         tools: "Python, CuPy, CUDA, YOLOv11, Multithreading",
         featured: true,
         links: [
+            { label: "Demo", icon: "fab fa-youtube", url: "https://www.youtube.com/watch?v=UlbMn2-57ZA" },
             { label: "Code", icon: "fab fa-github", url: "https://github.com/ahmaide/CWT-Optimized" }
         ]
     },
